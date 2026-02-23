@@ -1,0 +1,3 @@
+2026-02-23T20:59:36.881480500 | Algorithms Book:Ghaida Asiri:1234:5 | ISBN must be 13 digits
+2026-02-23T20:59:36.893982600 | No Author::2222222222222:5 | Title or Author is empty
+2026-02-23T21:04:23.034674400 | 9780132350884 | Duplicate ISBN found: 9780132350884
